@@ -18,7 +18,7 @@ dependencies = [
     "wtforms-validators<2",
     "Flask-SQLAlchemy<4",
     "Flask-Mail<1",
-    "python-dotenv<1",
+    "python-dotenv<2",
     "pandas<3",
     "numpy<2",
     "plotly<7",
